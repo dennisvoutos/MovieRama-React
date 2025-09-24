@@ -1,0 +1,250 @@
+/* Layout */
+.layout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0c0c0c 0%, #1a1a1a 50%, #0c0c0c 100%);
+}
+
+/* Header */
+.header {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 64px;
+
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerLogoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.headerLogo {
+  width: 40px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.searchContainer {
+  flex: 1;
+  max-width: 600px;
+
+  margin-right: 0;
+}
+
+.menuButton {
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  background: transparent;
+}
+
+.menuButton:hover {
+  color: #1890ff;
+  background: rgba(24, 144, 255, 0.1);
+}
+
+/* Content */
+.content {
+  margin-top: 64px;
+  min-height: calc(100vh - 64px);
+}
+
+/* Main Content */
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.contentHeader {
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  padding: 30px 40px;
+}
+
+.logoContainer {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  color: #fff !important;
+  font-weight: 300;
+  line-height: 1.4;
+  margin-bottom: 0 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  font-size: 20px !important;
+}
+
+.cardsContainer {
+  flex: 1;
+  overflow: hidden;
+}
+
+.placeholder {
+  text-align: center;
+  max-width: 600px;
+}
+
+.welcomeText {
+  color: #fff !important;
+  margin-bottom: 16px !important;
+  font-weight: 400;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Drawer */
+.drawer :global(.ant-drawer-content) {
+  background: linear-gradient(180deg, #0f0f0f 0%, #050505 100%);
+}
+
+.drawer :global(.ant-drawer-header) {
+  background: rgba(0, 0, 0, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.drawer :global(.ant-drawer-body) {
+  background: linear-gradient(180deg, #0f0f0f 0%, #050505 100%);
+  padding: 24px;
+}
+
+.drawer :global(.ant-drawer-title) {
+  color: #fff;
+  font-weight: 500;
+}
+
+.drawer :global(.ant-drawer-close) {
+  color: #fff;
+}
+
+.drawer :global(.ant-drawer-close):hover {
+  color: #1890ff;
+}
+
+.drawerMenu {
+  background: transparent !important;
+  border: none !important;
+}
+
+.drawerMenu :global(.ant-menu-item) {
+  color: #f0f2f5 !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-radius: 8px !important;
+  margin: 8px 0 !important;
+  height: 48px !important;
+  line-height: 48px !important;
+  transition: all 0.3s ease !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.drawerMenu :global(.ant-menu-item:hover) {
+  background: rgba(24, 144, 255, 0.15) !important;
+  color: #1890ff !important;
+  border-color: rgba(24, 144, 255, 0.3) !important;
+}
+
+.drawerMenu :global(.ant-menu-item-selected) {
+  background: rgba(24, 144, 255, 0.2) !important;
+  color: #1890ff !important;
+  border-color: #1890ff !important;
+  font-weight: 600 !important;
+}
+
+.drawerMenu :global(.ant-menu-item-selected):hover {
+  background: rgba(24, 144, 255, 0.25) !important;
+  color: #40a9ff !important;
+}
+
+.drawerMenu :global(.ant-menu-item-icon) {
+  font-size: 16px;
+  margin-right: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contentHeader {
+    padding: 20px 24px;
+  }
+
+  .logo {
+    width: 60px;
+    margin-bottom: 8px;
+  }
+
+  .title {
+    font-size: 18px !important;
+  }
+
+  .headerContent {
+    padding: 0 10px;
+    gap: 12px;
+  }
+
+  .headerLogo {
+    width: 32px;
+  }
+
+  .searchContainer {
+    margin: 0 10px;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .contentHeader {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    width: 50px;
+    margin-bottom: 6px;
+  }
+
+  .title {
+    font-size: 16px !important;
+  }
+
+  .headerContent {
+    gap: 8px;
+  }
+
+  .headerLogo {
+    width: 28px;
+  }
+}

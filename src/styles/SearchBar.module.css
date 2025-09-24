@@ -1,0 +1,131 @@
+.searchContainer {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.searchInput {
+  width: 100%;
+}
+
+.inputField {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 8px !important;
+  color: white !important;
+  font-size: 16px !important;
+  height: 48px !important;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.inputField:hover {
+  border-color: rgba(24, 144, 255, 0.5) !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.inputField:focus {
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.inputField::placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.searchIcon {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+}
+
+.searchDropdown {
+  background: rgba(0, 0, 0, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+}
+
+.searchDropdown :global(.ant-select-item) {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 12px !important;
+}
+
+.searchDropdown :global(.ant-select-item:hover) {
+  background: rgba(24, 144, 255, 0.1) !important;
+}
+
+.searchDropdown :global(.ant-select-item-option-selected) {
+  background: rgba(24, 144, 255, 0.2) !important;
+}
+
+.searchResultItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.resultPoster {
+  width: 40px;
+  height: 60px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.resultImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.resultInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.resultTitle {
+  color: white;
+  font-weight: 500;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.resultMeta {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .searchContainer {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .inputField {
+    height: 44px !important;
+    font-size: 14px !important;
+  }
+
+  .resultTitle {
+    font-size: 13px;
+  }
+
+  .resultMeta {
+    font-size: 11px;
+  }
+}
